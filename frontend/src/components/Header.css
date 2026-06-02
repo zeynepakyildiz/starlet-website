@@ -1,0 +1,60 @@
+.header {
+  background-color: #F5F5F5;
+  color: white;
+  padding: 1rem;
+  font-family: Montserrat, sans-serif;
+  font-weight: 500;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  width: 90%;
+  margin: 0 auto;
+  height: 80px;
+}
+
+.logo-image {
+  height: 75px;
+  width: 150px;
+  transition: transform 0.3s;
+  margin-left: 50px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  align-items: center;
+  margin-right: 30px;
+}
+
+.nav-links li a {
+  color: #1E3A8A;
+  text-decoration: none;
+  position: relative;
+  padding-bottom: 4px;
+  font-weight: 500;
+}
+
+/* Alt çizgi animasyon efekti */
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #2563EB;
+  transition: width 0.25s ease-in-out;
+}
+
+.nav-links li a:hover::after {
+  width: 100%;
+}
+
+

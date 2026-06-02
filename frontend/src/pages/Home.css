@@ -1,0 +1,166 @@
+.home {
+  text-align: center;
+  padding: 10px;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.home h1 {
+  font-size: 2.5rem;
+  color: #003087;
+  margin-bottom: 1rem;
+}
+
+.home p {
+  font-size: 1rem;
+  color: #333;
+  max-width: 900px;
+  margin: 0 auto 2rem;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #00C4CC;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  transition: background-color 0.3s;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.btn:hover {
+  background-color: #009ea1;
+  color: white;
+}
+
+.four-squares {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  width: 100vw;                  
+  margin-bottom: 10px;
+}
+
+.square {
+  padding: 60px 20px;
+  text-align: center;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  transform-style: preserve-3d;
+}
+
+.square:hover {
+  transform: perspective(600px) translateY(-6px) scale(1.015) translateZ(20px);
+  box-shadow: 0 12px 22px rgba(0, 0, 0, 0.25);
+  cursor: default;
+  position: relative;
+  z-index: 10;
+}
+
+.square:nth-child(1),
+.square:nth-child(4) {
+  background-color: #e5e5e5;
+}
+
+.square:nth-child(2),
+.square:nth-child(3) {
+  background-color: #f9f9f9;
+}
+
+.square h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.square p {
+  font-size: 1rem;
+}
+
+/* Hizmetlerimiz Bölümü */
+
+.services-section {
+  margin-top: 20px;
+  background-color: #f5f7fa; 
+  padding: 80px 20px; 
+  text-align: center;
+  width: 100vw;
+}
+
+.services-section h2 {
+  font-size: 2rem;
+  color: #1E3A8A;
+  margin-bottom: 20px;
+}
+
+.section-divider {
+  width: 80px;
+  margin: 0 auto 40px auto;
+  border: 2px solid #1E3A8A;
+}
+
+.services-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 280px;
+  max-width: 400px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  transform-style: preserve-3d;
+}
+
+.service-card:hover {
+  transform: perspective(600px) translateZ(30px); 
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.service-card h3 {
+  font-size: 1.5rem;
+  color: #003087;
+  margin-bottom: 0.5rem;
+}
+
+.service-card p {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* Responsive ayarlar */
+@media (max-width: 768px) {
+  .home h1 {
+    font-size: 2rem;
+  }
+  .home p {
+    font-size: 1rem;
+  }
+  .services-container {
+    flex-direction: column;
+  }
+  .service-card {
+    margin-bottom: 1rem;
+  }
+}

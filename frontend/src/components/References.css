@@ -1,0 +1,39 @@
+.references {
+  margin-top: 30px;
+  width: 100vw;
+  background-color: #f5f7fa;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.references-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #003087;
+  margin-bottom: 10px;
+}
+
+.references-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px 20px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.references-logos img {
+  flex: 0 1 calc(20% - 20px);
+  max-height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.references-logos img:hover {
+  transform: scale(1.1);
+}
+
+.section-divider {
+  margin-top: 20px;
+}

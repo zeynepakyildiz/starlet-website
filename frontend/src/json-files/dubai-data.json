@@ -1,0 +1,27 @@
+{
+    "countries": {
+        "dubai": {
+            "notes": [
+                "Dubai vizeleri için pasaportun aslına gerek yoktur. Mail yolu ile vize gelmektedir."
+            ],
+            "ticari": {
+                "categories": {
+                    "genel": [
+                        "RENKLİ ŞEKİLDE TARANMIŞ NÜFUS CÜZDANI (Önlü ve arkalı olacak)",
+                        "RENKLİ ŞEKİLDE TARANMIŞ PASAPORT (Kişisel bilgi içeren resimli sayfası yeterli.)",
+                        "1 ADET BİOMETRİK FOTOĞRAF (Aslı bize gönderilmelidir.)"
+                    ]
+                }
+            },
+            "turistik": {
+                "categories": {
+                    "genel": [
+                        "RENKLİ ŞEKİLDE TARANMIŞ NÜFUS CÜZDANI (Önlü ve arkalı olacak)",
+                        "RENKLİ ŞEKİLDE TARANMIŞ PASAPORT (Kişisel bilgi içeren resimli sayfası yeterli.)",
+                        "1 ADET BİOMETRİK FOTOĞRAF (Aslı bize gönderilmelidir.)"
+                    ]
+                }
+            }
+        }
+    }
+}

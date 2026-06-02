@@ -1,0 +1,90 @@
+.hakkımızda-page {
+  min-height: 100vh;
+  width: 100%;
+  text-align: center;
+}
+
+.earth-img {
+  height: 300px;
+  width: 300;
+}
+
+#starlet {
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px auto; 
+  height: auto;
+  max-width: 1000px;
+}
+
+#info-p {
+  font-size: 16px;
+  color: black;
+}
+
+.team {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background-color: #f5f7fa;
+  padding: 40px 20px 50px 20px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.team-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #3c3c4a;
+}
+
+.team-members {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.team-card {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+}
+
+.team-card h3 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #3c3c4a;
+  white-space: nowrap;
+}
+
+.team-card p {
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.team-email {
+  display: inline-block;
+  background-color: #00C4CC;
+  color: #fff;
+  padding: 8px;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.team-email:hover {
+  background-color: #1E3A8A;
+  color: white;
+}

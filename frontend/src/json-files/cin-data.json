@@ -1,0 +1,43 @@
+{
+    "countries": {
+        "cin": {
+            "notes": [
+                "*Kimlik fotokopi kağıdınızı, altına telefon numaranızı ve e-mail adresinizi yazarak gönderiniz*"
+            ],
+            "ticari": {
+                "categories": {
+                    "genel": [
+                        "GEÇERLİ PASAPORTUN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ(Pasaport Süresi 6 aydan az olmayacak)",
+                        "3.5×4.5CM EBATLARINDA ARKA FON BEYAZ 2 ADET BİYOMETRİK FOTOĞRAF(Fotoğraf daha önceki vizelerde kullanılmamış olacak ve son 6 ay içinde çektirilmiş olmalı)",
+                        "VARSA ESKİ PASAPORTLARINIZIN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ",
+                        "NÜFUS CÜZDANI FOTOKOPİSİ",
+                        "TAM VUKUATLI NÜFUS KAYIT ÖRNEĞİ (E-devlet üzerinden alırken ‘nüfus aile’ seçilecek ve tüm sorulara ‘evet’ işaretlenecek)",
+                        "İKAMETGAH BELGESİ (E-devlet üzerinden alınacak)",
+                        "ADLİ SİCİL KAYDI ( E-devletten alınmış olmalıdır)",
+                        "ÇALIŞTIĞI FİRMANIN ANTETLI KAĞIDINA ISLAK KASELİ VE İMZALI GOREVINIZI BELİRTEN, GİDİŞ DÖNÜŞ TARİHLERİNİ İÇEREN, SEYAHAT DETAYLARININ YAZILI OLDUGU İZİN YAZISI (Lütfen dilekçeleri açıklayıcı şekilde yazınız.)",
+                        "SSK HİZMET DÖKÜMÜ (E-devlet üzerinden QR kodlu alınması gerekiyor)",
+                        "SON YIL İŞLENMİŞ VERGİ LEVHASI",
+                        "FİRMANIN FAALİYET BELGESİ (Orjinal ıslak imzalı aslı olmalı ve son 3 ay içinde alınmış olmalı)"
+                    ]
+                }
+            },
+            "turistik": {
+                "categories": {
+                    "genel": [
+                        "GEÇERLİ PASAPORTUN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ(Pasaport Süresi 6 aydan az olmayacak)",
+                        "3.5×4.5CM EBATLARINDA ARKA FON BEYAZ 2 ADET BİYOMETRİK FOTOĞRAF(Fotoğraf daha önceki vizelerde kullanılmamış olacak ve son 6 ay içinde çektirilmiş olmalı)",
+                        "VARSA ESKİ PASAPORTLARINIZIN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ",
+                        "NÜFUS CÜZDANI FOTOKOPİSİ",
+                        "TAM VUKUATLI NÜFUS KAYIT ÖRNEĞİ (E-devlet üzerinden alırken ‘nüfus aile’ seçilecek ve tüm sorulara ‘evet’ işaretlenecek)",
+                        "İKAMETGAH BELGESİ (E-devlet üzerinden alınacak)",
+                        "ADLİ SİCİL KAYDI ( E-devletten alınmış olmalıdır)",
+                        "ÇALIŞTIĞI FİRMANIN ANTETLI KAĞIDINA ISLAK KASELİ VE İMZALI GOREVINIZI BELİRTEN, GİDİŞ DÖNÜŞ TARİHLERİNİ İÇEREN, SEYAHAT DETAYLARININ YAZILI OLDUGU İZİN YAZISI (Lütfen dilekçeleri açıklayıcı şekilde yazınız.)",
+                        "SSK HİZMET DÖKÜMÜ (E-devlet üzerinden QR kodlu alınması gerekiyor)",
+                        "SON YIL İŞLENMİŞ VERGİ LEVHASI",
+                        "FİRMANIN FAALİYET BELGESİ (Orjinal ıslak imzalı aslı olmalı ve son 3 ay içinde alınmış olmalı)"
+                    ]
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,84 @@
+{
+    "countries": {
+        "malta": {
+            "notes": [
+                "*Kimlik fotokopi kağıdınızı, altına telefon numaranızı ve e-mail adresinizi yazarak gönderiniz*",
+                "*Eğer çalıştığınız firma masraflarınızı karşılıyor ise gerekli olan şirket evraklarının kopyasından 1 adet hazırlamanız yeterlidir.*"
+            ],
+            "ticari": {
+                "categories": {
+                    "sigortali-calisanlar": [
+                        "GEÇERLİ PASAPORTUN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ(Pasaport Süresi 6 aydan az olmayacak)",
+                        "3.5×4.5CM EBATLARINDA ARKA FON BEYAZ 2 ADET BİYOMETRİK FOTOĞRAF(Fotoğraf daha önceki vizelerde kullanılmamış olacak ve son 6 ay içinde çektirilmiş olmalı)",
+                        "VARSA ESKİ PASAPORTLARINIZIN İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ",
+                        "NÜFUS CÜZDANI FOTOKOPİSİ",
+                        "TAM VUKUATLI NÜFUS KAYIT ÖRNEĞİ (E-devlet üzerinden alırken ‘nüfus aile’ seçilecek ve tüm sorulara ‘evet’ işaretlenecek)",
+                        "İKAMETGAH BELGESİ (E-devlet üzerinden alınacak)",
+                        "FUAR İSE KATILIM BELGESİ(Stand kurulacak ise fuar katılımcı kartının, fuardaki yerin krokisi ve stand bedelinin ödendiğinin ibraz edilmesi gereklidir. Stand kurulmayacak ise fuar giriş bileti veya davetiyenin ibraz edilmesi gereklidir.)",
+                        "TİCARİ DAVETİYE(Davet eden firmanın adı ve eksiksiz adresi, başvuru sahibinin adı,çalıştığı şirket adı ve şirketteki görevi, seyahatin tarihleri, duruma göre seyahat ve konaklama giderlerinin karşılandığına dair bilgi yer almalıdır. Daveti imzalayan kişinin kimlikbelgesinin kopyası ve kayıt harçlarının (var ise) ödendiğine dair onay belgesi.)",
+                        "ÇALIŞTIĞI FİRMANIN ANTETLI KAĞIDINA ISLAK KAŞELİ VE İMZALI GOREVINIZI BELİRTEN, GİDİŞ DÖNÜŞ TARİHLERİNİ İÇEREN, SEYAHAT DETAYLARININ YAZILI OLDUGU İZİN ONAYI YAZISI (Lütfen dilekçeleri açıklayıcı şekilde yazınız. Sabit iş telefonu ve adresi, imzalayan kişinin ismi ve pozisyonu, göreve baslangıç tarihi, seyahat süresi, çalışanın pozisyonu )",
+                        "ŞAHSİ DİLEKÇE (Vize başvurunuz ile ilgili açıklama yapmak veya iletmek istediğiniz durumları içeren Türkçe yada İngilizce yazılmış imza ve tarihli dilekçe.)",
+                        "SSK İŞE GİRİŞ BİLDİRGESİ(E-devlet üzerinden alınacak)",
+                        "SSK HİZMET DÖKÜMÜ (E-devlet üzerinden QR kodlu alınması gerekiyor)",
+                        "SON 3 AYLIK FİRMADAN ISLAK KAŞELİ VE İMZALI MAAŞ BORDROLARI",
+                        "FİRMANIN İMZA SİRKÜLERİ",
+                        "SON YIL İŞLENMİŞ VERGİ LEVHASI",
+                        "FİRMANIN FAALİYET BELGESİ(E-imzalı veya ıslak imzalı aslı olmalı ve son 3 ay içinde alınmış olmalı)",
+                        "FİRMANIN TICARET SİCİL GAZETESİ",
+                        "FİRMANIN SON 3 AYLIK HESAP HAREKETLERİNİ GÖSTEREN BANKADAN ISLAK KAŞELİ VE İMZALI BAKIYELİ GÜNCEL TARİHTE ALINMIŞ BANKA HESAP DÖKÜMÜ VE EKİNE İMZALAYANLARIN İMZA SİRKÜSÜ (randevu tarihinizden önce son 15 gün içinde alınmış olmalıdır.)",
+                        "SEYAHAT SÜRESİNİ KAPSAYAN 30.000€ TEMİNATLI ZORUNLU SEYAHAT SAĞLIK SİGORTASI(Firmamız tarafından yaptırabilirsiniz)",
+                        "KONFİRMELİ OTEL REZERVASYONU",
+                        "UÇAK REZERVASYONU"
+                    ],
+                    "firma-sahipleri": [
+                        "GEÇERLİ PASAPORTUN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ(Pasaport süresi 6 aydan az olmayacak)",
+                        "3.5×4.5CM EBATLARINDA ARKA FON BEYAZ 2 ADET BİYOMETRİK FOTOĞRAF(Fotoğraf daha önceki vizelerde kullanılmamış olacak ve son 6 ay içinde çektirilmiş olmalı)",
+                        "VARSA ESKİ PASAPORTLARINIZIN İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ",
+                        "NÜFUS CÜZDANI FOTOKOPİSİ",
+                        "TAM VUKUATLI NÜFUS KAYIT ORNEGI (E-devlet üzerinden alırken ‘nüfus aile’ seçilecek ve tüm sorulara ‘evet’ işaretlenecek)",
+                        "İKAMETGAH BELGESİ (E-devlet üzerinden alınacak)",
+                        "FUAR İSE KATILIM BELGESİ(Stand kurulacak ise fuar katılımcı kartının, fuardaki yerin krokisi ve stand bedelinin ödendiğinin ibraz edilmesi gereklidir. Stand kurulmayacak ise fuar giriş bileti veya davetiyenin ibraz edilmesi gereklidir.)",
+                        "TİCARİ DAVETİYE(Davet eden firmanın adı ve eksiksiz adresi, başvuru sahibinin adı,çalıştığı şirket adı ve şirketteki görevi, seyahatin tarihleri, duruma göre seyahat ve konaklama giderlerinin karşılandığına dair bilgi yer almalıdır. Daveti imzalayan kişinin kimlik belgesinin kopyası ve kayıt harçlarının (var ise) ödendiğine dair onay belgesi.)",
+                        "BAŞKONSOLOSLUĞA HİTABEN YAZILMIŞ FİRMANIN ANTETLI KAĞIDINA ISLAK KAŞELİ VE İMZALI VIZE TALEP DİLEKÇESI(Lütfen dilekçeleri açıklayıcı şekilde yazınız.Sabit iş telefonu ve adresi, imzalayan kişinin ismi ve pozisyonu, göreve baslangıç tarihi, seyahat süresi, çalışanın pozisyonu )",
+                        "ŞAHSİ DİLEKÇE (Vize başvurunuz ile ilgili açıklama yapmak veya iletmek istediğiniz durumları içeren Türkçe yada İngilizce yazılmış imza ve tarihli dilekçe.)",
+                        "FİRMANIN İMZA SİRKÜLERİ",
+                        "SON YIL İŞLENMİŞ VERGİ LEVHASI",
+                        "FİRMANIN FAALİYET BELGESİ (E-imzalı veya ıslak imzalı aslı olmalı ve son 3 ay içinde alınmış olmalı)",
+                        "FİRMANIN TICARET SİCİL GAZETESİ",
+                        "FİRMANIN SON 3 AYLIK HESAP HAREKETLERI GÖSTEREN BANKADAN ISLAK KAŞELİ İMZALI,BAKİYELİ,GÜNCEL TARİHTE ALINMIŞ BANKA HESAP DÖKÜMÜ VE EKİNE İMZALAYANLARIN İMZA SİRKÜSÜ (randevu tarihinizden önce son 15 gün içinde alınmış olmalıdır.)",
+                        "SEYAHAT SÜRESİNİ KAPSAYAN 30.000€ TEMİNATLI ZORUNLU SEYAHAT SAĞLIK SİGORTASI (Firmamız tarafından yaptırabilirsiniz)",
+                        "KONFİRMELİ OTEL REZERVASYONU",
+                        "UÇAK REZERVASYONU"
+                    ],
+                    "kamu-gorevlileri": [
+                        "GEÇERLİ PASAPORTUN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ(Pasaport Süresi 6 aydan az olmayacak)",
+                        "3.5×4.5CM EBATLARINDA ARKA FON BEYAZ 2 ADET BİYOMETRİK FOTOĞRAF(Fotoğraf daha önceki vizelerde kullanılmamış olacak ve son 6 ay içinde çektirilmiş olmalı)",
+                        "VARSA ESKİ PASAPORTLARINIZIN İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ",
+                        "NÜFUS CÜZDANI FOTOKOPİSİ",
+                        "TAM VUKUATLI NÜFUS KAYIT ÖRNEĞİ (E-devlet üzerinden alırken ‘nüfus aile’ seçilecek ve tüm sorulara ‘evet’ işaretlenecek)",
+                        "İKAMETGAH BELGESİ (E-devlet üzerinden alınacak)",
+                        "FUAR İSE KATILIM BELGESİ(Stand kurulacak ise fuar katılımcı kartının, fuardaki yerin krokisi ve stand bedelinin ödendiğinin ibraz edilmesi gereklidir. Stand kurulmayacak ise fuar giriş bileti veya davetiyenin ibraz edilmesi gereklidir.)",
+                        "TİCARİ DAVETİYE(Davet eden firmanın adı ve eksiksiz adresi, başvuru sahibinin adı,çalıştığı şirket adı ve şirketteki görevi, seyahatin tarihleri, duruma göre seyahat ve konaklama giderlerinin karşılandığına dair bilgi yer almalıdır. Daveti imzalayan kişinin kimlikbelgesinin kopyası ve kayıt harçlarının (var ise) ödendiğine dair onay belgesi.)",
+                        "KURUMUN ANTETLI KAĞIDINA ISLAK KASELİ VE İMZALI GOREVINIZI BELİRTEN, GİDİŞ DÖNÜŞ TARİHLERİNİ İÇEREN, SEYAHAT DETAYLARININ YAZILI OLDUGU İZİN YAZISI(Lütfen dilekçeleri açıklayıcı şekilde yazınız. Sabit iş telefonu ve adresi, imzalayan kişinin ismi ve pozisyonu, göreve baslangıç tarihi, seyahat süresi, çalışanın pozisyonu )",
+                        "ŞAHSİ DİLEKÇE (Vize başvurunuz ile ilgili açıklama yapmak veya iletmek istediğiniz durumları içeren Türkçe yada İngilizce yazılmış imza ve tarihli dilekçe.)",
+                        "VAR İSE SSK İŞE GİRİŞ BİLDİRGESİ(E-devlet üzerinden alınacak)",
+                        "VAR İSE SSK HİZMET DÖKÜMÜ (E-devlet üzerinden QR kodlu alınması gerekiyor)",
+                        "SON 3 AYLIK FİRMADAN ISLAK KAŞELİ VE İMZALI MAAŞ BORDROLARI (E-devletten alınan maaş bordroları bile kurumdan kaşeli ve imzalı olması gerekiyor)",
+                        "KURUMUN SON 3 AYLIK HESAP HAREKETLERİNİ GÖSTEREN BANKADAN ISLAK KAŞELİ VE İMZALI BAKIYELİ GÜNCEL TARİHTE ALINMIŞ BANKA HESAP DÖKÜMÜ VE EKİNE İMZALAYANLARIN İMZA SİRKÜSÜ (randevu tarihinizden önce son 15 gün içinde alınmış olmalıdır.)",
+                        "SEYAHAT SÜRESİNİ KAPSAYAN 30.000€ TEMİNATLI ZORUNLU SEYAHAT SAĞLIK SİGORTASI(Firmamız tarafından yaptırabilirsiniz)",
+                        "KONFİRMELİ OTEL REZERVASYONU",
+                        "UÇAK REZERVASYONU"
+                    ],
+                    "masraf-firma-sahibi": [
+                        "FİRMANIN İMZA SİRKÜLERİ",
+                        "SON YIL İŞLENMİŞ VERGİ LEVHASI",
+                        "FİRMANIN FAALİYET BELGESİ (E-imzalı veya ıslak imzalı aslı olmalı ve son 3 ay içinde alınmış olmalı)",
+                        "FİRMANIN TICARET SİCİL GAZETESİ",
+                        "FİRMANIN SON 3 AYLIK HESAP HAREKETLERI GÖSTEREN BANKADAN ISLAK KAŞELİ İMZALI,BAKİYELİ,GÜNCEL TARİHTE ALINMIŞ BANKA HESAP DÖKÜMÜ VE EKİNE İMZALAYANLARIN İMZA SİRKÜSÜ (randevu tarihinizden önce son 15 gün içinde alınmış olmalıdır.)",
+                        "FİRMADAN MASRAFLARI KARŞILADIĞINA DAİR DİLEKÇE."
+                    ]
+                }
+            }
+        }
+    }
+}

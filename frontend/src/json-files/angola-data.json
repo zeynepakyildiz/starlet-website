@@ -1,0 +1,52 @@
+{
+    "countries": {
+        "angola": {
+            "notes": [
+                "*Kimlik fotokopi kağıdınızı, altına telefon numaranızı ve e-mail adresinizi yazarak gönderiniz*"
+            ],
+            "ticari": {
+                "categories": {
+                    "genel": [
+                        "GEÇERLİ PASAPORTUN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ(Pasaport Süresi seyahat dönüşünden sonra en az 1 yıl daha geçerli olmalıdır.)",
+                        "3×4 CM EBATLARINDA ARKA FON BEYAZ 2 ADET BİYOMETRİK FOTOĞRAF(Fotoğraf daha önceki vizelerde kullanılmamış olacak ve son 6 ay içinde çektirilmiş olmalı)",
+                        "VARSA ESKİ PASAPORTLARINIZIN İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ",
+                        "NÜFUS CÜZDANI FOTOKOPİSİ",
+                        "TAM VUKUATLI NÜFUS KAYIT ÖRNEĞİ (E-devlet üzerinden alırken ‘nüfus aile’ seçilecek ve tüm sorulara ‘evet’ işaretlenecek)",
+                        "İKAMETGAH BELGESİ (E-devlet üzerinden alınacak)",
+                        "BAŞKONSOLOSLUĞA HİTABEN SEYAHAT TARİHLERİ VE GİDİŞ AMACI,BELİRTİLMİŞ VIZE TALEP DİLEKÇESI(Lütfen dilekçeleri açıklayıcı şekilde yazınız)",
+                        "SARIHUMMA AŞI KARTI VE FOTOKOPİSİ",
+                        "UÇAK REZERVASYONU",
+                        "KİŞİNİN SON 3 AYLIK HESAP HAREKETLERİNİ GÖSTEREN BANKADAN ISLAK KAŞELİ VE İMZALI BAKIYELİ GÜNCEL TARİHTE ALINMIŞ BANKA HESAP DÖKÜMÜ VE EKİNE İMZALAYANLARIN İMZA SİRKÜSÜ",
+                        "YENİ TARİHLİ SABIKA KAYDI (E-devlet üzerinden alınmalı ve Portekizceye çevirilmeli)",
+                        "BAKANLIK ONAYLI DAVETİYE"
+                    ],
+                    "masraflar-baskasi-tarafindan-karsilanacak": [
+                        "KİŞİNİN SON 3 AYLIK HESAP HAREKETLERİNİ GÖSTEREN BANKADAN ISLAK KAŞELİ VE İMZALI BAKIYELİ GÜNCEL TARİHTE ALINMIŞ BANKA HESAP DÖKÜMÜ VE EKİNE İMZALAYANLARIN İMZA SİRKÜSÜ",
+                        "KİŞİDEN MASRAFLARI KARŞILADIĞINA DAİR DİLEKÇE"
+                    ]
+                }
+            },
+            "turistik": {
+                "categories": {
+                    "genel": [
+                        "GEÇERLİ PASAPORTUN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ(Pasaport Süresi seyahat dönüşünden sonra en az 1 yıl daha geçerli olmalıdır.)",
+                        "3×4 CM EBATLARINDA ARKA FON BEYAZ 2 ADET BİYOMETRİK FOTOĞRAF(Fotoğraf daha önceki vizelerde kullanılmamış olacak ve son 6 ay içinde çektirilmiş olmalı)",
+                        "VARSA ESKİ PASAPORTLARINIZIN İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ",
+                        "NÜFUS CÜZDANI FOTOKOPİSİ",
+                        "TAM VUKUATLI NÜFUS KAYIT ÖRNEĞİ (E-devlet üzerinden alırken ‘nüfus aile’ seçilecek ve tüm sorulara ‘evet’ işaretlenecek)",
+                        "İKAMETGAH BELGESİ (E-devlet üzerinden alınacak)",
+                        "BAŞKONSOLOSLUĞA HİTABEN SEYAHAT TARİHLERİ VE GİDİŞ AMACI,BELİRTİLMİŞ VIZE TALEP DİLEKÇESI(Lütfen dilekçeleri açıklayıcı şekilde yazınız)",
+                        "SARIHUMMA AŞI KARTI VE FOTOKOPİSİ",
+                        "UÇAK REZERVASYONU",
+                        "KİŞİNİN SON 3 AYLIK HESAP HAREKETLERİNİ GÖSTEREN BANKADAN ISLAK KAŞELİ VE İMZALI BAKIYELİ GÜNCEL TARİHTE ALINMIŞ BANKA HESAP DÖKÜMÜ VE EKİNE İMZALAYANLARIN İMZA SİRKÜSÜ",
+                        "YENİ TARİHLİ SABIKA KAYDI (E-devlet üzerinden alınmalı ve Portekizceye çevirilmeli)"
+                    ],
+                    "masraflar-baskasi-tarafindan-karsilanacak": [
+                        "KİŞİNİN SON 3 AYLIK HESAP HAREKETLERİNİ GÖSTEREN BANKADAN ISLAK KAŞELİ VE İMZALI BAKIYELİ GÜNCEL TARİHTE ALINMIŞ BANKA HESAP DÖKÜMÜ VE EKİNE İMZALAYANLARIN İMZA SİRKÜSÜ",
+                        "KİŞİDEN MASRAFLARI KARŞILADIĞINA DAİR DİLEKÇE"
+                    ]
+                }
+            }
+        }
+    }
+}

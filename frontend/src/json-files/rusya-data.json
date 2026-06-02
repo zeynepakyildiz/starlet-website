@@ -1,0 +1,19 @@
+{
+    "countries": {
+        "rusya": {
+            "notes": [
+                "*Kimlik fotokopi kağıdınızı, altına telefon numaranızı ve e-mail adresinizi yazarak gönderiniz*"
+            ],
+            "turistik": {
+                "categories": {
+                    "genel": [
+                        "NUFÜS CÜZDANI FOTOKOPİSİ (Önlü ve arkalı olacak)",
+                        "PASAPORT VE PASAPORT FOTOKOPİSİ ( Kişisel bilgileri içeren resimli sayfası yeterli.)",
+                        "2 ADET BİYOMETRİK FOTOĞRAF (Aslı bize gönderilmelidir.)",
+                        "OTEL VE UÇAK REZERVASYONU"
+                    ]
+                }
+            }
+        }
+    }
+}

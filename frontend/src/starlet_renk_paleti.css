@@ -1,0 +1,49 @@
+/* 🎨 STARLET TURİZM RENK PALETİ */
+
+/* ========================= */
+/*       ANA RENKLER         */
+/* ========================= */
+
+/* Koyu Mavi - Başlıklar, navbar ve önemli vurgular için */
+--primary-dark-blue: #1E3A8A;
+
+/* Turkuaz - Butonlar, ikonlar, hover efektleri için */
+--primary-turquoise: #00C4CC;
+
+/* ========================= */
+/*       VURGU RENKLERİ       */
+/* ========================= */
+
+/* Altın Sarısı - Premium hizmetler ve özel kampanyalar için */
+--accent-gold: #FFD700;
+
+/* Mercan Kırmızısı - Promosyonlar, kullanıcı dostu alanlar için */
+--accent-coral: #FF6F61;
+
+/* ========================= */
+/*       NÖTR RENKLER        */
+/* ========================= */
+
+/* Açık Gri - Arka plan ve kart alanları için */
+--neutral-light-gray: #F5F5F5;
+
+/* Koyu Gri - Metinler ve alt başlıklar için */
+--neutral-dark-gray: #4A5568;
+
+/* ========================= */
+/*        EK RENKLER         */
+/* ========================= */
+
+/* Beyaz - Temel arka plan */
+--extra-white: #FFFFFF;
+
+/* Deniz Mavisi - Hover veya link rengi olarak */
+--extra-blue: #2563EB;
+
+/* Açık Turkuaz - Hover geçişi veya ikincil vurgu rengi */
+--extra-light-turquoise: #5EEAD4;
+
+/* Buton rengi 
+#10b981
+/* Hover hali
+#059669

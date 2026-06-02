@@ -1,0 +1,144 @@
+{
+    "countries": {
+        "polonya": {
+            "notes": [
+                "*Kimlik fotokopi kağıdınızı, altına telefon numaranızı ve e-mail adresinizi yazarak gönderiniz*",
+                "18 yaş altı çocuklar için Anne ve Babadan noterden alınmış Muvafakat name belgesi gereklidir."
+            ],
+            "calisma-vizesi": {
+                "categories": {
+                    "genel": [
+                        "1. GEÇERLİ PASAPORTUN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ(Pasaport Süresi 6 aydan az olmayacak)",
+                        "2. 3.5×4.5CM EBATLARINDA ARKA FON BEYAZ 2 ADET BİYOMETRİK FOTOĞRAF(Fotoğraf daha önceki vizelerde kullanılmamış olacak ve son 6 ay içinde çektirilmiş olmalı, gözlüksüz ve omuzlar görünmelidir.)",
+                        "3. VARSA ESKİ PASAPORTLARINIZIN İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ",
+                        "4. NÜFUS CÜZDANI FOTOKOPİSİ",
+                        "5. TAM VUKUATLI NÜFUS KAYIT ÖRNEĞİ (E-devlet üzerinden alırken ‘nüfus aile’ seçilecek ve tüm sorulara ‘evet’ işaretlenecek)",
+                        "6. İKAMETGAH BELGESİ (E-devlet üzerinden alınacak)",
+                        "7. BAKANLIK ONAYLI ÇALIŞMA DAVETİYESİ",
+                        "8. MESLEKİ YETERLİLİK BELGESİ",
+                        "9. ADLİ SİCİL KAYDI (E-devlet üzerinden alınacak)",
+                        "10. ASKERLİK TERHİS BELGESİ (E-devlet üzerinden alınacak)",
+                        "11. ÇALIŞMA VİZESİ İÇİN SİGORTA ZORUNLU SEYAHAT SİGORTASI (Firmamız tarafından yaptırabilirsiniz.)"
+                    ]
+                }
+            },
+            "turistik": {
+                "categories": {
+                    "sigortali-calisanlar": [
+                        "GEÇERLİ PASAPORTUN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ(Pasaport Süresi dönüş tarihinden itibaren en az 6 ay geçerli olmalıdır.)",
+                        "3.5×4.5CM EBATLARINDA ARKA FON BEYAZ 2 ADET BİYOMETRİK FOTOĞRAF(Fotoğraf daha önceki vizelerde kullanılmamış olacak ve son 6 ay içinde çektirilmiş olmalı)",
+                        "VARSA ESKİ PASAPORTUN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ",
+                        "NÜFUS CÜZDANI FOTOKOPİSİ",
+                        "TAM VUKUATLI NÜFUS KAYIT ÖRNEĞİ (E-devlet üzerinden alırken ‘nüfus aile’ seçilecek ve tüm sorulara ‘evet’ işaretlenecek)",
+                        "İKAMETGAH BELGESİ (E-devlet üzerinden alınacak)",
+                        "BAŞKONSOLOSLUĞA HİTABEN SEYAHAT TARİHLERİ VE GİDİŞ AMACI BELİRTİLMİŞ VIZE TALEP DİLEKÇESI(Lütfen dilekçeleri açıklayıcı şekilde yazınız)",
+                        "ÇALIŞTIĞI FİRMANIN ANTETLI KAĞIDINA İSMİ SOYİSMİ, PASAPORT NUMARASI, HANGİ TARİHTEN İTİBAREN BU İŞ YERİNDE ÇALIŞTIĞI, GÖREVİ, GİDİŞ-GELİŞ TARİHİ, GİDİŞ AMACINI VE ÇALIŞANIN ÜCRETLİ Mİ YOKSA ÜCRETSİZ Mİ İZİNLİ OLDUĞUNU BELİRTEN, KALAN TATİL GÜN SAYISININ YAZILI OLDUĞU ISLAK KASELİ VE İMZALI DİLEKÇE (Lütfen dilekçeleri açıklayıcı şekilde yazınız.)",
+                        "ŞİRKETİN ANTETLİ KAĞIDINA ÇALIŞANIN POZİSYON VE SON 3 AYA AİT MAAŞ BİLGİSİNİN BELİRTİLDİĞİ YAZI",
+                        "SSK İŞE GİRİŞ BİLDİRGESİ(E-devlet üzerinden alınacak)",
+                        "SSK HİZMET DÖKÜMÜ (E-devlet üzerinden QR kodlu alınması gerekiyor)",
+                        "SON 3 AYLIK FİRMADAN ISLAK KAŞELİ VE İMZALI MAAŞ BORDROLARI",
+                        "FİRMANIN İMZA SİRKÜLERİ",
+                        "SON YIL İŞLENMİŞ VERGİ LEVHASI",
+                        "FİRMANIN FAALİYET BELGESİ(E-imzalı veya ıslak imzalı aslı olmalı ve son 3 ay içinde alınmış olmalı)",
+                        "FİRMANIN TICARET SİCİL GAZETESİ",
+                        "KİŞİNİN SON 3 AYLIK HESAP HAREKETLERİNİ GÖSTEREN BANKADAN ISLAK KAŞELİ VE İMZALI BAKIYELİ GÜNCEL TARİHTE ALINMIŞ BANKA HESAP DÖKÜMÜ VE EKİNE İMZALAYANLARIN İMZA SİRKÜSÜ",
+                        "VARSA TAPU FOTOKOPİLERİ,ARAÇ RUHSATLARI",
+                        "SEYAHAT SÜRESİNİ KAPSAYAN 30.000€ TEMİNATLI ZORUNLU SEYAHAT SAĞLIK SİGORTASI(Firmamız tarafından yaptırabilirsiniz)",
+                        "KONFİRMELİ OTEL REZERVASYONU",
+                        "UÇAK REZERVASYONU"
+                    ],
+                    "firma-sahipleri": [
+                        "GEÇERLİ PASAPORTUN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ(Pasaport süresi dönüş tarihinden itibaren en az 6 ay geçerli olmalıdır.)",
+                        "3.5×4.5CM EBATLARINDA ARKA FON BEYAZ 2 ADET BİYOMETRİK FOTOĞRAF(Fotoğraf daha önceki vizelerde kullanılmamış olacak ve son 6 ay içinde çektirilmiş olmalı)",
+                        "VARSA ESKİ PASAPORTUN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ",
+                        "NÜFUS CÜZDANI FOTOKOPİSİ",
+                        "TAM VUKUATLI NÜFUS KAYIT ORNEGI (E-devlet üzerinden alırken ‘nüfus aile’ seçilecek ve tüm sorulara ‘evet’ işaretlenecek)",
+                        "İKAMETGAH BELGESİ (E-devlet üzerinden alınacak)",
+                        "BAŞKONSOLOSLUĞA HİTABEN YAZILMIŞ FİRMANIN ANTETLI KAĞIDINA ISLAK KAŞELİ VE İMZALI VIZE TALEP DİLEKÇESI(Lütfen dilekçeleri açıklayıcı şekilde yazınız.)",
+                        "FİRMANIN İMZA SİRKÜLERİ",
+                        "SON YIL İŞLENMİŞ VERGİ LEVHASI",
+                        "FİRMANIN FAALİYET BELGESİ (E-imzalı veya ıslak imzalı aslı olmalı ve son 3 ay içinde alınmış olmalı)",
+                        "FİRMANIN TICARET SİCİL GAZETESİ",
+                        "KİŞİNİN SON 3 AYLIK HESAP HAREKETLERİNİ GÖSTEREN BANKADAN ISLAK KAŞELİ VE İMZALI, BAKİYELİ, GÜNCEL TARİHTE ALINMIŞ BANKA HESAP DÖKÜMÜ VE EKİNE İMZALAYANLARIN İMZA SİRKÜSÜ",
+                        "FİRMANIN SON 3 AYLIK HESAP HAREKETLERI GÖSTEREN BANKADAN ISLAK KAŞELİ İMZALI,BAKİYELİ,GÜNCEL TARİHTE ALINMIŞ BANKA HESAP DÖKÜMÜ VE EKİNE İMZALAYANLARIN İMZA SİRKÜSÜ",
+                        "VARSA TAPU FOTOKOPİLERİ,ARAÇ RUHSATLARI",
+                        "SEYAHAT SÜRESİNİ KAPSAYAN 30.000€ TEMİNATLI ZORUNLU SEYAHAT SAĞLIK SİGORTASI (Firmamız tarafından yaptırabilirsiniz)",
+                        "KONFİRMELİ OTEL REZERVASYONU",
+                        "UÇAK REZERVASYONU"
+                    ],
+                    "emekli": [
+                        "GEÇERLİ PASAPORTUN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ (Pasaport süresi 6 aydan az olmayacak ve pasaportta KKTC kaşesi olmayacak)",
+                        "3.5×4.5CM EBATLARINDA ARKA FON BEYAZ 2 ADET BİYOMETRİK FOTOĞRAF(Fotoğraf daha önceki vizelerde kullanılmamış olacak ve son 6 ay içinde çektirilmiş olmalı)",
+                        "VARSA ESKİ PASAPORTUN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ",
+                        "NÜFUS CÜZDANI FOTOKOPİSİ",
+                        "TAM VUKUATLI NÜFUS KAYIT ORNEGI (E-devlet üzerinden alırken ‘nüfus aile’ seçilecek ve tüm sorulara ‘evet’ işaretlenecek)",
+                        "İKAMETGAH BELGESİ (E-devlet üzerinden alınacak)",
+                        "BAŞKONSOLLUĞA HİTABEN SEYAHAT TARİHLERİ VE GİDİŞ AMACI BELİRTİLMİŞ VIZE TALEP DİLEKÇESI(Lütfen dilekçeleri açıklayıcı şekilde yazınız)",
+                        "EMEKLİLİK BELGESİ (E-devlet üzerinden QR kodlu alınacak)",
+                        "KİŞİNİN EMEKLİ MAAŞININ YATTIĞI SON 3 AYLIK, GÜNCEL TARİHTE ALINMIŞ BANKA HESAP DÖKÜMÜ ISLAK KAŞELİ VE İMZALI VE EKİNE İMZALAYANLARIN İMZA SİRKÜSÜ",
+                        "KİŞİNİN SON 3 AYLIK HESAP HAREKETLERİNİ GÖSTEREN BANKADAN ISLAK KAŞELİ VE İMZALI, BAKİYELİ, GÜNCEL TARİHTE ALINMIŞ BANKA HESAP DÖKÜMÜ VE EKİNE İMZALAYANLARIN İMZA SİRKÜSÜ",
+                        "VARSA TAPU FOTOKOPİLERİ,ARAÇ RUHSATLARI",
+                        "SEYAHAT SÜRESİNİ KAPSAYAN 30.000€ TEMİNATLI ZORUNLU SEYAHAT SAĞLIK SİGORTASI(Firmamız tarafından yaptırabilirsiniz.)",
+                        "KONFİRMELİ OTEL REZERVASYONU",
+                        "UÇAK REZERVASYONU"
+                    ],
+                    "kamu-gorevlileri": [
+                        "GEÇERLİ PASAPORTUN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ(Pasaport Süresi 6 aydan az olmayacak ve pasaportta KKTC kaşesi olmayacak)",
+                        "3.5×4.5CM EBATLARINDA ARKA FON BEYAZ 2 ADET BİYOMETRİK FOTOĞRAF(Fotoğraf daha önceki vizelerde kullanılmamış olacak ve son 6 ay içinde çektirilmiş olmalı)",
+                        "VARSA ESKİ PASAPORTUN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ",
+                        "NÜFUS CÜZDANI FOTOKOPİSİ",
+                        "TAM VUKUATLI NÜFUS KAYIT ÖRNEĞİ (E-devlet üzerinden alırken ‘nüfus aile’ seçilecek ve tüm sorulara ‘evet’ işaretlenecek)",
+                        "İKAMETGAH BELGESİ (E-devlet üzerinden alınacak)",
+                        "BAŞKONSOLLUĞA HİTABEN SEYAHAT TARİHLERİ VE GİDİŞ AMACI BELİRTİLMİŞ VIZE TALEP DİLEKÇESI(Lütfen dilekçeleri açıklayıcı şekilde yazınız)",
+                        "KURUMUN ANTETLI KAĞIDINA T.C KİMLİK NUMARASI, PASAPORT NUMARASI, HANGİ TARİHTEN İTİBAREN BU İŞ YERİNDE ÇALIŞTIĞI, GÖREVİ, GİDİŞ-GELİŞ TARİHİ, GİDİŞ AMACINI İÇEREN ISLAK KASELİ VE İMZALI DİLEKÇE (Lütfen dilekçeleri açıklayıcı şekilde yazınız.)",
+                        "VAR İSE SSK İŞE GİRİŞ BİLDİRGESİ(E-devlet üzerinden alınacak)",
+                        "VAR İSE SSK HİZMET DÖKÜMÜ (E-devlet üzerinden QR kodlu alınması gerekiyor)",
+                        "SON 3 AYLIK FİRMADAN ISLAK KAŞELİ VE İMZALI MAAŞ BORDROLARI (E-devletten alınan maaş bordroları bile kurumdan kaşeli ve imzalı olması gerekiyor)",
+                        "KİŞİNİN SON 3 AYLIK HESAP HAREKETLERİNİ GÖSTEREN BANKADAN ISLAK KAŞELİ VE İMZALI BAKIYELİ GÜNCEL TARİHTE ALINMIŞ BANKA HESAP DÖKÜMÜ VE EKİNE İMZALAYANLARIN İMZA SİRKÜSÜ",
+                        "VARSA TAPU FOTOKOPİLERİ,ARAÇ RUHSATLARI",
+                        "SEYAHAT SÜRESİNİ KAPSAYAN 30.000€ TEMİNATLI ZORUNLU SEYAHAT SAĞLIK SİGORTASI(Firmamız tarafından yaptırabilirsiniz)",
+                        "KONFİRMELİ OTEL REZERVASYONU",
+                        "UÇAK REZERVASYONU"
+                    ],
+                    "ogrenci": [
+                        "GEÇERLİ PASAPORTUN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ(Pasaport Süresi 6 aydan az olmayacak ve pasaportta KKTC kaşesi olmayacak)",
+                        "3.5×4.5CM EBATLARINDA ARKA FON BEYAZ 2 ADET BİYOMETRİK FOTOĞRAF(Fotoğraf daha önceki vizelerde kullanılmamış olacak ve son 6 ay içinde çektirilmiş olmalı)",
+                        "VARSA ESKİ PASAPORTUN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ",
+                        "NÜFUS CÜZDANI FOTOKOPİSİ",
+                        "TAM VUKUATLI NÜFUS KAYIT ÖRNEĞİ (E-devlet üzerinden alırken ‘nüfus aile’ seçilecek ve tüm sorulara ‘evet’ işaretlenecek)",
+                        "İKAMETGAH BELGESİ (E-devlet üzerinden alınacak)",
+                        "BAŞKONSOLLUĞA HİTABEN SEYAHAT TARİHLERİ VE GİDİŞ AMACI BELİRTİLMİŞ VIZE TALEP DİLEKÇESI(Lütfen dilekçeleri açıklayıcı şekilde yazınız)",
+                        "18 YAŞ ALTI ÖĞRENCİLER ICIN EBEBEYNLERINDEN VIZE TALEP VE MASRAF DİLEKÇESI(Lütfen dilekçeleri açıklayıcı şekilde yazınız)",
+                        "OKUL ÖĞRENCİ BELGESİ ASLI",
+                        "SEYAHAT SÜRESİNİ KAPSAYAN 30.000€ TEMİNATLI ZORUNLU SEYAHAT SAĞLIK SİGORTASI(Firmamız tarafından yaptırabilirsiniz)",
+                        "KONFİRMELİ OTEL REZERVASYONU",
+                        "UÇAK REZERVASYONU"
+                    ],
+                    "masraf-sigortali": [
+                        "ÇALIŞTIĞI FİRMANIN ANTETLI KAĞIDINA ISLAK KASELİ VE İMZALI GOREV YAZISI (Lütfen dilekçeleri açıklayıcı şekilde yazınız.)",
+                        "SSK İŞE GİRİŞ BİLDİRGESİ(E-devlet üzerinden alınacak)",
+                        "SSK HİZMET DÖKÜMÜ (E-devlet üzerinden QR kodlu alınması gerekiyor)",
+                        "SON 3 AYLIK FİRMADAN ISLAK KAŞELİ VE İMZALI MAAŞ BORDROLARI",
+                        "FİRMANIN İMZA SİRKÜLERİ",
+                        "SON YIL İŞLENMİŞ VERGİ LEVHASI",
+                        "FİRMANIN FAALİYET BELGESİ(E-imzalı veya ıslak imzalı aslı olmalı ve son 3 ay içinde alınmış olmalı)",
+                        "FİRMANIN TICARET SİCİL GAZETESİ",
+                        "KİŞİNİN SON 3 AYLIK HESAP HAREKETLERİNİ GÖSTEREN BANKADAN ISLAK KAŞELİ VE İMZALI BAKIYELİ GÜNCEL TARİHTE ALINMIŞ BANKA HESAP DÖKÜMÜ VE EKİNE İMZALAYANLARIN İMZA SİRKÜSÜ",
+                        "VARSA TAPU FOTOKOPİLERİ,ARAÇ RUHSATLARI",
+                        "KİŞİDEN MASRAFLARI KARŞILADIĞINA DAİR DİLEKÇE."
+                    ],
+                    "masraf-firma-sahibi": [
+                        "FİRMANIN İMZA SİRKÜLERİ",
+                        "SON YIL İŞLENMİŞ VERGİ LEVHASI",
+                        "FİRMANIN FAALİYET BELGESİ (E-imzalı veya ıslak imzalı aslı olmalı ve son 3 ay içinde alınmış olmalı)",
+                        "FİRMANIN TICARET SİCİL GAZETESİ",
+                        "KİŞİNİN SON 3 AYLIK HESAP HAREKETLERİNİ GÖSTEREN BANKADAN ISLAK KAŞELİ VE İMZALI, BAKİYELİ, GÜNCEL TARİHTE ALINMIŞ BANKA HESAP DÖKÜMÜ VE EKİNE İMZALAYANLARIN İMZA SİRKÜSÜ",
+                        "FİRMANIN SON 3 AYLIK HESAP HAREKETLERI GÖSTEREN BANKADAN ISLAK KAŞELİ İMZALI,BAKİYELİ,GÜNCEL TARİHTE ALINMIŞ BANKA HESAP DÖKÜMÜ VE EKİNE İMZALAYANLARIN İMZA SİRKÜSÜ",
+                        "VARSA TAPU FOTOKOPİLERİ,ARAÇ RUHSATLARI",
+                        "KİŞİDEN MASRAFLARI KARŞILADIĞINA DAİR DİLEKÇE."
+                    ]
+                }
+            }
+        }
+    }
+}

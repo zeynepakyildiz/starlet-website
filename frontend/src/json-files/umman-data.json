@@ -1,0 +1,24 @@
+{
+    "countries": {
+        "umman": {
+            "notes": [
+                "Yabancı uyruklularda; Anne & Baba adı ve medeni hal bilgilerini içeren bir dilekçe gerekmektedir.",
+                "Turistik Vize alanlar vizenin verildiği tarihten itibaren 1 ay içerisinde ülkeye giriş yapmak zorundadırlar, aksi takdirde vize geçerliliğini yitirir.",
+                "Vize çok girişli ise, ülkedeki azami kalış süresi 30 gündür. Vize tek girişli ise, ülkedeki azami kalış süresi yapmış olduğunuz vize başvurunuz baz alınarak 10 veya 30 gündür."
+            ],
+            "turistik": {
+                "categories": {
+                    "genel": [
+                        "GEÇERLİ PASAPORTUN ASLI VE İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ(Pasaport Süresi 1 yıldan az olmayacak)",
+                        "6×4 CM EBATLARINDA ARKA FON BEYAZ 2 ADET BİYOMETRİK FOTOĞRAF(Fotoğraf daha önceki vizelerde kullanılmamış olacak ve son 6 ay içinde çektirilmiş olmalı)",
+                        "VARSA ESKİ PASAPORTLARINIZIN İŞLEM GÖRMÜŞ SAYFALARIN FOTOKOPİLERİ",
+                        "NÜFUS CÜZDANI FOTOKOPİSİ",
+                        "UMMAN FAHRİ KONSOLOSLUĞU’NA HİTABEN YAZILACAK BAŞVURU MEKTUBU. DİLEKÇEDE BAŞVURU SAHİBİNİN MESLEKİ BİLGİLERİ, ŞAHSİ ADRESİ, MEDENİ HALİ, İRTİBAT NUMARASI (GSM NO) VE E-POSTA ADRESİNİN BELİRTİLMESİ GEREKMEKTEDİR. (ÇALIŞANLAR İÇİN ŞİRKET ANTETLİ KAĞIDINA YAZILACAK)",
+                        "KONFİRMELİ OTEL REZERVASYONU",
+                        "UÇAK REZERVASYONU"
+                    ]
+                }
+            }
+        }
+    }
+}

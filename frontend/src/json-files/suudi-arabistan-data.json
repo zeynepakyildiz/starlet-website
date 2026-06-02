@@ -1,0 +1,33 @@
+{
+    "countries": {
+        "suudi-arabistan": {
+            "notes": [],
+            "ticari": {
+                "categories": {
+                    "genel": [
+                        "GEÇERLİ PASAPORTUN ASLI (Pasaport Süresi 1 yıldan az olmayacak ve pasaportta karşılıklı 2 boş sayfası olacak)",
+                        "4X6 CM EBATLARINDA ARKA FON BEYAZ 2 ADET BİYOMETRİK FOTOĞRAF (Fotoğraf daha önceki vizelerde kullanılmamış olacak ve son 6 ay içinde çektirilmiş olmalı)",
+                        "PASAPORT RENKLİ FOTOKOPİSİ (Fotoğraflı sayfa)",
+                        "NÜFUS CÜZDANI FOTOKOPİSİ (Renkli olacak ve kişinin şahsi cep telefonu yazılacak)",
+                        "DAVETİYE FOTOKOPİSİ (ARABİSTAN)",
+                        "DAVETİYEYİ GÖNDEREN KİŞİN İKAME KOPYASI",
+                        "SON BEŞ YIL İÇERİSİNDE ZİYARET EDİLEN ÜLKELERE AİT GİRİŞ, ÇIKIŞ TARİHLERİ VE NEDENLERİ DÜZ BİR KAĞIDA YAZILACAK VE İMZALANACAK (A4 KAĞIDI)"
+                    ]
+                }
+            },
+            "turistik": {
+                "categories": {
+                    "genel": [
+                        "GEÇERLİ PASAPORTUN ASLI (Pasaport Süresi 1 yıldan az olmayacak ve pasaportta karşılıklı 2 boş sayfası olacak)",
+                        "4X6 CM EBATLARINDA ARKA FON BEYAZ 2 ADET BİYOMETRİK FOTOĞRAF (Fotoğraf daha önceki vizelerde kullanılmamış olacak ve son 6 ay içinde çektirilmiş olmalı)",
+                        "PASAPORT RENKLİ FOTOKOPİSİ ( Fotoğraflı sayfa)",
+                        "NÜFUS CÜZDANI FOTOKOPİSİ (Renkli olacak ve kişinin şahsi cep telefonu yazılacak)",
+                        "DAVETİYE FOTOKOPİSİ (ARABİSTAN)",
+                        "DAVETİYEYİ GÖNDEREN KİŞİN İKAME KOPYASI",
+                        "SON BEŞ YIL İÇERİSİNDE ZİYARET EDİLEN ÜLKELERE AİT GİRİŞ, ÇIKIŞ TARİHLERİ VE NEDENLERİ DÜZ BİR KAĞIDA YAZILACAK VE İMZALANACAK (A4 KAĞIDI)"
+                    ]
+                }
+            }
+        }
+    }
+}
